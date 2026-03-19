@@ -1,0 +1,11 @@
+{
+    "name": "float_normalized_config_2",
+    "pathTrain": "./datasets/processed/employee/train_config_2.npz",
+    "pathTrainTest": "./datasets/processed/employee/train_test_config_2.npz",
+    "pathFinalTest": "./datasets/processed/employee/final_test_config_2.npz",
+    "size_total": 500,
+    "size_train": 349,
+    "size_train_test": 75,
+    "size_final_test": 76,
+    "seed": 42
+}

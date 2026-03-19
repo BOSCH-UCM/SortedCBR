@@ -1,0 +1,15 @@
+table Water_potability_key {
+
+ph:int;
+hardness:int;
+solids:int;
+chloramines:int;
+sulfate:int;
+conductivity:int;
+organic_carbon:int;
+trihalomethanes:int;
+turbidity:int;
+
+} 
+
+root_type Water_potability_key;

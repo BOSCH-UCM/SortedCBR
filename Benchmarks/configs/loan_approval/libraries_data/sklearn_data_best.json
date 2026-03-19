@@ -1,0 +1,12 @@
+{
+    "name": "sklearn_best_k17_manhattan_uniform_ball_tree",
+    "library": "sklearn",
+    "version": "1.3.0",
+    "libraryParams": {
+        "n_neighbors": 17,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "algorithm": "ball_tree",
+        "leaf_size": 20
+    }
+}

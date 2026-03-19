@@ -1,0 +1,17 @@
+table Employee_key {
+
+education:int;
+joining_year:int;
+city:int;
+
+payment_tier:int;
+age:int;
+gender:bool;
+
+ever_benched:bool;
+experience_in_current_domain:int;
+
+leave_or_not:bool;
+} 
+
+root_type Employee_key;

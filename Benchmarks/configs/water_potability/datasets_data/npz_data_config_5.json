@@ -1,0 +1,11 @@
+{
+    "name": "float_normalized_config_5",
+    "pathTrain": "./datasets/processed/water_potability/train_config_5.npz",
+    "pathTrainTest": "./datasets/processed/water_potability/train_test_config_5.npz",
+    "pathFinalTest": "./datasets/processed/water_potability/final_test_config_5.npz",
+    "size_total": 2011,
+    "size_train": 1407,
+    "size_train_test": 302,
+    "size_final_test": 302,
+    "seed": 42
+}

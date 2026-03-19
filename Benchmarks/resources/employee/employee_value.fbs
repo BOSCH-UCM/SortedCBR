@@ -1,0 +1,6 @@
+
+table Employee_value {
+leave_or_not:bool;
+} 
+
+root_type Employee_value;

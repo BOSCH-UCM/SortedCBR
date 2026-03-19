@@ -1,0 +1,10 @@
+{
+  "name": "k5_chebyshev_distance",
+  "library": "sklearn",
+  "version": "1.3.0",
+  "libraryParams": {
+    "n_neighbors": 5,
+    "metric": "chebyshev",
+    "weights": "distance"
+  }
+}

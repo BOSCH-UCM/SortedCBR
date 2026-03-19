@@ -1,0 +1,16 @@
+table Stellar_key {
+
+alpha:int;
+delta:int;
+
+uv_filter:int;
+green_filter:int;
+red_filter:int;
+near_ir_filter:int;
+ir_filter:int;
+
+red_shift:int;
+
+} 
+
+root_type Stellar_key;

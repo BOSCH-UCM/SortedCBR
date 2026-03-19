@@ -1,0 +1,11 @@
+{
+    "name": "float_normalized_config_4",
+    "pathTrain": "./datasets/processed/stellar/train_config_4.npz",
+    "pathTrainTest": "./datasets/processed/stellar/train_test_config_4.npz",
+    "pathFinalTest": "./datasets/processed/stellar/final_test_config_4.npz",
+    "size_total": 2000,
+    "size_train": 1399,
+    "size_train_test": 300,
+    "size_final_test": 301,
+    "seed": 42
+}

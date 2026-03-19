@@ -1,0 +1,16 @@
+{
+    "name": "scbr_stellar_reorder01_k3",
+    "library": "scbr",
+    "version": "0.4.0",
+    "libraryParams": {
+        "n_neighbors": 3,
+        "serialization_format": 0,
+        "compression_config_path": "./configs/stellar/scbr/compression.cfg",
+        "reorder_config_path_initialize": "./configs/stellar/scbr/reorder_01.cfg",
+        "reorder_config_path_after_load": "./configs/stellar/scbr/reorder_01.cfg",
+        "order_data_schema_path": "./resources/stellar/stellar_key.bfbs",
+        "unorder_data_schema_path": "./resources/stellar/stellar_value.bfbs",
+        "key_encoder": "stellar_default",
+        "value_decoder": "stellar_default"
+    }
+}

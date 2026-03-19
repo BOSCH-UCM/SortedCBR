@@ -1,0 +1,13 @@
+{
+  "name": "scbr_k5_default",
+  "library": "scbr",
+  "version": "0.4.0",
+  "libraryParams": {
+    "n_neighbors": 9,
+    "serialization_format": 0,
+    "compression_config_path": "./configs/employee/scbr/compression.cfg",
+    "reorder_config_path": "./configs/employee/scbr/reorder_02.cfg",
+    "order_data_schema_path": "./resources/employee/employee_key.bfbs",
+    "unorder_data_schema_path": "./resources/employee/employee_value.bfbs"
+  }
+}

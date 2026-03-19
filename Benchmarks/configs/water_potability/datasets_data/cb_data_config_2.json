@@ -1,0 +1,165 @@
+{
+    "name": "water_potability_hybrid_config_2",
+    "reorder_config_path": "./configs/water_potability/scbr/reorder_01.cfg",
+    "pathTrain": "./datasets/processed/water_potability/cb_train_config_2.cb",
+    "pathTrainTest": "./datasets/processed/water_potability/cb_train_test_config_2.npz",
+    "pathFinalTest": "./datasets/processed/water_potability/cb_final_test_config_2.npz",
+    "size_total": 500,
+    "size_train": 349,
+    "size_train_test": 75,
+    "size_final_test": 76,
+    "seed": 42,
+    "encoding": {
+        "type": "float_to_int_quantization",
+        "target_bits": null,
+        "use_robust_range": false,
+        "lower_quantile": 0.005,
+        "upper_quantile": 0.995,
+        "columns": [
+            "ph",
+            "Hardness",
+            "Solids",
+            "Chloramines",
+            "Sulfate",
+            "Conductivity",
+            "Organic_carbon",
+            "Trihalomethanes",
+            "Turbidity"
+        ],
+        "quantization_specs": {
+            "ph": {
+                "column": "ph",
+                "full_min": 1.4317815547427415,
+                "full_max": 13.999999999999998,
+                "encode_min": 1.4317815547427415,
+                "encode_max": 13.999999999999998,
+                "step": 0.002,
+                "levels": 6286,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "Hardness": {
+                "column": "Hardness",
+                "full_min": 73.4922336890611,
+                "full_max": 306.6274814200808,
+                "encode_min": 73.4922336890611,
+                "encode_max": 306.6274814200808,
+                "step": 0.1,
+                "levels": 2333,
+                "bits": 12,
+                "coverage": 1.0
+            },
+            "Solids": {
+                "column": "Solids",
+                "full_min": 3413.08163340648,
+                "full_max": 50793.898916874045,
+                "encode_min": 3413.08163340648,
+                "encode_max": 50793.898916874045,
+                "step": 10.0,
+                "levels": 4740,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "Chloramines": {
+                "column": "Chloramines",
+                "full_min": 2.4843799772443687,
+                "full_max": 13.127000000000002,
+                "encode_min": 2.4843799772443687,
+                "encode_max": 13.127000000000002,
+                "step": 0.002,
+                "levels": 5323,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "Sulfate": {
+                "column": "Sulfate",
+                "full_min": 182.39737024563613,
+                "full_max": 481.0306423059972,
+                "encode_min": 182.39737024563613,
+                "encode_max": 481.0306423059972,
+                "step": 0.1,
+                "levels": 2988,
+                "bits": 12,
+                "coverage": 1.0
+            },
+            "Conductivity": {
+                "column": "Conductivity",
+                "full_min": 210.31918197203672,
+                "full_max": 753.3426195583046,
+                "encode_min": 210.31918197203672,
+                "encode_max": 753.3426195583046,
+                "step": 0.1,
+                "levels": 5432,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "Organic_carbon": {
+                "column": "Organic_carbon",
+                "full_min": 2.1999999999999886,
+                "full_max": 24.75539236988334,
+                "encode_min": 2.1999999999999886,
+                "encode_max": 24.75539236988334,
+                "step": 0.005,
+                "levels": 4513,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "Trihalomethanes": {
+                "column": "Trihalomethanes",
+                "full_min": 14.343161445011162,
+                "full_max": 114.20867137787718,
+                "encode_min": 14.343161445011162,
+                "encode_max": 114.20867137787718,
+                "step": 0.02,
+                "levels": 4995,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "Turbidity": {
+                "column": "Turbidity",
+                "full_min": 1.8443716036962137,
+                "full_max": 6.357438520067428,
+                "encode_min": 1.8443716036962137,
+                "encode_max": 6.357438520067428,
+                "step": 0.001,
+                "levels": 4515,
+                "bits": 13,
+                "coverage": 1.0
+            }
+        },
+        "input_conflict_analysis": {
+            "train": {
+                "total_rows": 349,
+                "unique_input_patterns": 349,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "train_test": {
+                "total_rows": 75,
+                "unique_input_patterns": 75,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "final_test": {
+                "total_rows": 76,
+                "unique_input_patterns": 76,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "all_splits_combined": {
+                "total_rows": 500,
+                "unique_input_patterns": 500,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            }
+        }
+    }
+}

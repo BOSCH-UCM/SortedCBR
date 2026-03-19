@@ -1,0 +1,16 @@
+{
+    "name": "scbr_loan_reorder01_k17",
+    "library": "scbr",
+    "version": "0.4.0",
+    "libraryParams": {
+        "n_neighbors": 17,
+        "serialization_format": 0,
+        "compression_config_path": "./configs/loan_approval/scbr/compression.cfg",
+        "reorder_config_path_initialize": "./configs/loan_approval/scbr/reorder_01.cfg",
+        "reorder_config_path_after_load": "./configs/loan_approval/scbr/best_accuracy/reorder_01.cfg",
+        "order_data_schema_path": "./resources/loan_approval/loan_approval_key.bfbs",
+        "unorder_data_schema_path": "./resources/loan_approval/loan_approval_value.bfbs",
+        "key_encoder": "loan_approval_default",
+        "value_decoder": "loan_approval_default"
+    }
+}

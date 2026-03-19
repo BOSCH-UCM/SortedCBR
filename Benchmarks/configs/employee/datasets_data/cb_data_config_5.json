@@ -1,0 +1,12 @@
+{
+    "name": "employee_hybrid_config_5",
+    "reorder_config_path": "./configs/employee/scbr/reorder_02.cfg",
+    "pathTrain": "./datasets/processed/employee/cb_train_config_5.cb",
+    "pathTrainTest": "./datasets/processed/employee/cb_train_test_config_5.npz",
+    "pathFinalTest": "./datasets/processed/employee/cb_final_test_config_5.npz",
+    "size_total": 2764,
+    "size_train": 1934,
+    "size_train_test": 415,
+    "size_final_test": 415,
+    "seed": 42
+}

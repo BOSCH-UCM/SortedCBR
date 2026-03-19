@@ -1,0 +1,196 @@
+{
+    "name": "loan_approval_hybrid_config_4",
+    "reorder_config_path": "./configs/loan_approval/scbr/reorder_01.cfg",
+    "compression_config_path": "./configs/loan_approval/scbr/compression.cfg",
+    "pathTrain": "./datasets/processed/loan_approval/cb_train_config_4.cb",
+    "pathTrainTest": "./datasets/processed/loan_approval/cb_train_test_config_4.npz",
+    "pathFinalTest": "./datasets/processed/loan_approval/cb_final_test_config_4.npz",
+    "size_total": 2000,
+    "size_train": 1399,
+    "size_train_test": 300,
+    "size_final_test": 301,
+    "seed": 42,
+    "encoding": {
+        "type": "hybrid_binary_categorical_and_float_to_int_quantization",
+        "target_bits": null,
+        "use_robust_range": false,
+        "lower_quantile": 0.005,
+        "upper_quantile": 0.995,
+        "columns": [
+            "no_of_dependents",
+            "education",
+            "self_employed",
+            "income_annum",
+            "loan_amount",
+            "loan_term",
+            "cibil_score",
+            "residential_assets_value",
+            "commercial_assets_value",
+            "luxury_assets_value",
+            "bank_asset_value"
+        ],
+        "categorical_columns": [
+            "education",
+            "self_employed"
+        ],
+        "numeric_columns": [
+            "no_of_dependents",
+            "income_annum",
+            "loan_amount",
+            "loan_term",
+            "cibil_score",
+            "residential_assets_value",
+            "commercial_assets_value",
+            "luxury_assets_value",
+            "bank_asset_value"
+        ],
+        "categorical_binary_encoding": {
+            "bits_per_column": 1,
+            "maps": {
+                "education": {
+                    "Not Graduate": 0,
+                    "Graduate": 1
+                },
+                "self_employed": {
+                    "No": 0,
+                    "Yes": 1
+                }
+            }
+        },
+        "quantization_specs": {
+            "no_of_dependents": {
+                "column": "no_of_dependents",
+                "full_min": 0.0,
+                "full_max": 5.0,
+                "encode_min": 0.0,
+                "encode_max": 5.0,
+                "step": 1.0,
+                "levels": 6,
+                "bits": 3,
+                "coverage": 1.0
+            },
+            "income_annum": {
+                "column": "income_annum",
+                "full_min": 200000.0,
+                "full_max": 9900000.0,
+                "encode_min": 200000.0,
+                "encode_max": 9900000.0,
+                "step": 100000.0,
+                "levels": 98,
+                "bits": 7,
+                "coverage": 1.0
+            },
+            "loan_amount": {
+                "column": "loan_amount",
+                "full_min": 300000.0,
+                "full_max": 38800000.0,
+                "encode_min": 300000.0,
+                "encode_max": 38800000.0,
+                "step": 100000.0,
+                "levels": 386,
+                "bits": 9,
+                "coverage": 1.0
+            },
+            "loan_term": {
+                "column": "loan_term",
+                "full_min": 2.0,
+                "full_max": 20.0,
+                "encode_min": 2.0,
+                "encode_max": 20.0,
+                "step": 2.0,
+                "levels": 10,
+                "bits": 4,
+                "coverage": 1.0
+            },
+            "cibil_score": {
+                "column": "cibil_score",
+                "full_min": 300.0,
+                "full_max": 900.0,
+                "encode_min": 300.0,
+                "encode_max": 900.0,
+                "step": 1.0,
+                "levels": 601,
+                "bits": 10,
+                "coverage": 1.0
+            },
+            "residential_assets_value": {
+                "column": "residential_assets_value",
+                "full_min": -100000.0,
+                "full_max": 29100000.0,
+                "encode_min": -100000.0,
+                "encode_max": 29100000.0,
+                "step": 100000.0,
+                "levels": 293,
+                "bits": 9,
+                "coverage": 1.0
+            },
+            "commercial_assets_value": {
+                "column": "commercial_assets_value",
+                "full_min": 0.0,
+                "full_max": 19400000.0,
+                "encode_min": 0.0,
+                "encode_max": 19400000.0,
+                "step": 100000.0,
+                "levels": 195,
+                "bits": 8,
+                "coverage": 1.0
+            },
+            "luxury_assets_value": {
+                "column": "luxury_assets_value",
+                "full_min": 300000.0,
+                "full_max": 39100000.0,
+                "encode_min": 300000.0,
+                "encode_max": 39100000.0,
+                "step": 100000.0,
+                "levels": 389,
+                "bits": 9,
+                "coverage": 1.0
+            },
+            "bank_asset_value": {
+                "column": "bank_asset_value",
+                "full_min": 0.0,
+                "full_max": 14700000.0,
+                "encode_min": 0.0,
+                "encode_max": 14700000.0,
+                "step": 100000.0,
+                "levels": 148,
+                "bits": 8,
+                "coverage": 1.0
+            }
+        },
+        "input_conflict_analysis": {
+            "train": {
+                "total_rows": 1399,
+                "unique_input_patterns": 1399,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "train_test": {
+                "total_rows": 300,
+                "unique_input_patterns": 300,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "final_test": {
+                "total_rows": 301,
+                "unique_input_patterns": 301,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "all_splits_combined": {
+                "total_rows": 2000,
+                "unique_input_patterns": 2000,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            }
+        }
+    }
+}

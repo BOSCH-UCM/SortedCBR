@@ -1,0 +1,7 @@
+table Water_potability_value {
+
+potability:bool;
+
+} 
+
+root_type Water_potability_value;

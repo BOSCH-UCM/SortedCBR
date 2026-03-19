@@ -1,0 +1,153 @@
+{
+    "name": "stellar_hybrid_config_0",
+    "reorder_config_path": "./configs/stellar/scbr/reorder_01.cfg",
+    "pathTrain": "./datasets/processed/stellar/cb_train_config_0.cb",
+    "pathTrainTest": "./datasets/processed/stellar/cb_train_test_config_0.npz",
+    "pathFinalTest": "./datasets/processed/stellar/cb_final_test_config_0.npz",
+    "size_total": 100,
+    "size_train": 69,
+    "size_train_test": 15,
+    "size_final_test": 16,
+    "seed": 42,
+    "encoding": {
+        "type": "float_to_int_quantization",
+        "target_bits": null,
+        "use_robust_range": false,
+        "lower_quantile": 0.005,
+        "upper_quantile": 0.995,
+        "columns": [
+            "alpha",
+            "delta",
+            "UV_filter",
+            "green_filter",
+            "red_filter",
+            "near_IR_filter",
+            "IR_filter",
+            "red_shift"
+        ],
+        "quantization_specs": {
+            "alpha": {
+                "column": "alpha",
+                "full_min": 1.166205856,
+                "full_max": 357.7654909,
+                "encode_min": 1.166205856,
+                "encode_max": 357.7654909,
+                "step": 0.0001,
+                "levels": 3565994,
+                "bits": 22,
+                "coverage": 1.0
+            },
+            "delta": {
+                "column": "delta",
+                "full_min": -10.14598191,
+                "full_max": 63.63088638,
+                "encode_min": -10.14598191,
+                "encode_max": 63.63088638,
+                "step": 0.0001,
+                "levels": 737770,
+                "bits": 20,
+                "coverage": 1.0
+            },
+            "UV_filter": {
+                "column": "UV_filter",
+                "full_min": 16.93729,
+                "full_max": 27.30018,
+                "encode_min": 16.93729,
+                "encode_max": 27.30018,
+                "step": 0.001,
+                "levels": 10364,
+                "bits": 14,
+                "coverage": 1.0
+            },
+            "green_filter": {
+                "column": "green_filter",
+                "full_min": 15.70544,
+                "full_max": 24.04924,
+                "encode_min": 15.70544,
+                "encode_max": 24.04924,
+                "step": 0.001,
+                "levels": 8345,
+                "bits": 14,
+                "coverage": 1.0
+            },
+            "red_filter": {
+                "column": "red_filter",
+                "full_min": 15.07486,
+                "full_max": 22.56554,
+                "encode_min": 15.07486,
+                "encode_max": 22.56554,
+                "step": 0.001,
+                "levels": 7492,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "near_IR_filter": {
+                "column": "near_IR_filter",
+                "full_min": 14.75773,
+                "full_max": 21.68183,
+                "encode_min": 14.75773,
+                "encode_max": 21.68183,
+                "step": 0.001,
+                "levels": 6926,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "IR_filter": {
+                "column": "IR_filter",
+                "full_min": 14.49195,
+                "full_max": 21.72071,
+                "encode_min": 14.49195,
+                "encode_max": 21.72071,
+                "step": 0.001,
+                "levels": 7230,
+                "bits": 13,
+                "coverage": 1.0
+            },
+            "red_shift": {
+                "column": "red_shift",
+                "full_min": -0.001707439,
+                "full_max": 2.711624,
+                "encode_min": -0.001707439,
+                "encode_max": 2.711624,
+                "step": 1e-05,
+                "levels": 271335,
+                "bits": 19,
+                "coverage": 1.0
+            }
+        },
+        "input_conflict_analysis": {
+            "train": {
+                "total_rows": 69,
+                "unique_input_patterns": 69,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "train_test": {
+                "total_rows": 15,
+                "unique_input_patterns": 15,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "final_test": {
+                "total_rows": 16,
+                "unique_input_patterns": 16,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            },
+            "all_splits_combined": {
+                "total_rows": 100,
+                "unique_input_patterns": 100,
+                "duplicated_rows": 0,
+                "conflicting_input_patterns": 0,
+                "conflicting_rows": 0,
+                "max_unique_labels_per_input": 1
+            }
+        }
+    }
+}

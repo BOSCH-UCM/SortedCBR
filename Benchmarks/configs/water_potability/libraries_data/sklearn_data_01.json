@@ -1,0 +1,11 @@
+{
+    "name": "sklearn_k9_manhattan_uniform_brute",
+    "library": "sklearn",
+    "version": "1.3.0",
+    "libraryParams": {
+        "n_neighbors": 9,
+        "metric": "manhattan",
+        "weights": "uniform",
+        "algorithm": "brute"
+    }
+}

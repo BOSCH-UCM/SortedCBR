@@ -1,0 +1,6 @@
+
+table Loan_approval_value {
+leave_or_not:bool;loan_status:bool;
+} 
+
+root_type Loan_approval_value;

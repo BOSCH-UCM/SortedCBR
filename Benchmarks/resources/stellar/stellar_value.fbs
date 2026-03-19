@@ -1,0 +1,7 @@
+table Stellar_value {
+
+class:int;
+
+} 
+
+root_type Stellar_value;

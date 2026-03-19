@@ -1,0 +1,15 @@
+{
+    "name": "scbr_water_reorder01_k9",
+    "library": "scbr",
+    "version": "0.4.0",
+    "libraryParams": {
+        "n_neighbors": 9,
+        "serialization_format": 0,
+        "compression_config_path": "./configs/water_potability/scbr/compression.cfg",
+        "reorder_config_path_initialize": "./configs/water_potability/scbr/reorder_01.cfg",
+        "order_data_schema_path": "./resources/water_potability/water_potability_key.bfbs",
+        "unorder_data_schema_path": "./resources/water_potability/water_potability_value.bfbs",
+        "key_encoder": "water_potability_default",
+        "value_decoder": "water_potability_default"
+    }
+}
